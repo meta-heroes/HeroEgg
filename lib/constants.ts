@@ -236,7 +236,6 @@ export const COMPANY_INFO: { label: string; value: string[] }[] = [
   { label: "会社名", value: ["株式会社Hero Egg"] },
   { label: "本店住所", value: ["〒530-0027", "大阪府大阪市北区堂山町1-5", "三共梅田ビル 8F"] },
   { label: "設立日", value: ["2026年5月28日"] },
-  { label: "代表取締役", value: ["近藤にこる"] },
   { label: "資本金", value: ["100万円"] },
   { label: "店舗情報", value: ["なんば店", "〒556-0011", "大阪府大阪市浪速区難波中2-10-70", "なんばパークス1階"] },
 ];

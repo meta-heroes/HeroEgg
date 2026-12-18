@@ -276,7 +276,7 @@ export default function AboutPage() {
           <SectionDivider id="member" title="メンバー紹介" />
           <Reveal className="mb-[60px]">
             <MemberRow
-              role="代表取締役"
+              role="プロデューサー"
               name="近藤 にこる"
               photo="/images/about/member-nikoru-bg.png"
               catch={["挑戦の場を、", "地域から世界へ広げていく"]}

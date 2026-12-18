@@ -26,7 +26,6 @@ export default function PrivacyPage() {
       <LegalUL>
         <LegalLI>事業者名：株式会社Hero Egg</LegalLI>
         <LegalLI>所在地：〒530-0027 大阪府大阪市北区堂山町1-5 三共梅田ビル8F</LegalLI>
-        <LegalLI>代表者：代表取締役 近藤にこる</LegalLI>
       </LegalUL>
 
       <LegalH2>2. 取得する個人情報</LegalH2>
