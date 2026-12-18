@@ -12,19 +12,19 @@ import {
 export const metadata: Metadata = {
   title: "プライバシーポリシー | Hero Egg",
   description:
-    "株式会社Hero Eggにおける個人情報の取扱い方針（プライバシーポリシー）です。取得する情報・利用目的・第三者提供・開示請求等について定めています。",
+    "株式会社Meta Heroesにおける個人情報の取扱い方針（プライバシーポリシー）です。取得する情報・利用目的・第三者提供・開示請求等について定めています。",
 };
 
 export default function PrivacyPage() {
   return (
     <LegalPageLayout title="プライバシーポリシー" eyebrow="Privacy" updatedAt="2026年6月4日">
       <LegalP>
-        株式会社Hero Egg（以下「当社」といいます）は、当社が運営するDX教育施設「Hero Egg」、本ウェブサイトおよび関連サービス（以下「本サービス」といいます）における利用者の個人情報を、個人情報の保護に関する法律（個人情報保護法）その他の関係法令を遵守し、以下の方針に基づき適切に取り扱います。
+        株式会社Meta Heroes（以下「当社」といいます）は、当社が運営するDX教育施設「Hero Egg」、本ウェブサイトおよび関連サービス（以下「本サービス」といいます）における利用者の個人情報を、個人情報の保護に関する法律（個人情報保護法）その他の関係法令を遵守し、以下の方針に基づき適切に取り扱います。
       </LegalP>
 
       <LegalH2>1. 事業者情報</LegalH2>
       <LegalUL>
-        <LegalLI>事業者名：株式会社Hero Egg</LegalLI>
+        <LegalLI>事業者名：株式会社Meta Heroes</LegalLI>
         <LegalLI>所在地：〒530-0027 大阪府大阪市北区堂山町1-5 三共梅田ビル8F</LegalLI>
       </LegalUL>
 
@@ -84,7 +84,7 @@ export default function PrivacyPage() {
         本ポリシーに関するお問い合わせ、個人情報の取扱いに関するご請求等は、下記までご連絡ください。
       </LegalP>
       <LegalUL>
-        <LegalLI>株式会社Hero Egg 個人情報お問い合わせ窓口</LegalLI>
+        <LegalLI>株式会社Meta Heroes 個人情報お問い合わせ窓口</LegalLI>
         <LegalLI>メール：customer@meta-heroes.io</LegalLI>
         <LegalLI>
           お問い合わせフォーム：

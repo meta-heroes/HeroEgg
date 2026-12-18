@@ -30,7 +30,7 @@ export function CompanyOverview() {
         <div className="relative aspect-[542/744] w-full">
           <Image
             src="/images/about/company-office.jpg"
-            alt="株式会社Hero Egg なんば本店オフィス"
+            alt="Hero Egg なんば店"
             fill
             sizes="(max-width: 1024px) 100vw, 542px"
             className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-105"
