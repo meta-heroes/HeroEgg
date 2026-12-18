@@ -8,7 +8,7 @@ import { PageHeader } from "@/components/sections/PageHeader";
 export const metadata: Metadata = {
   title: "企業情報 | Hero Egg",
   description:
-    "株式会社Hero Eggの企業情報。会社名・本店所在地・設立日・資本金・店舗情報をご紹介します。",
+    "Hero Eggの運営会社・株式会社Meta Heroesの企業情報。会社名・本店所在地・設立日・資本金・店舗情報をご紹介します。",
 };
 
 /** カード見出しの卵ドット（青→橙→緑→赤→黄、Figma 538:371-375 準拠） */

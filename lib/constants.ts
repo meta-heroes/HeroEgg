@@ -242,11 +242,11 @@ export const NEWS_ITEMS = [
 
 /** 企業情報ページ「会社概要」テーブル（Figma node 538:404 準拠） */
 export const COMPANY_INFO: { label: string; value: string[] }[] = [
-  { label: "会社名", value: ["株式会社Hero Egg"] },
+  { label: "会社名", value: ["株式会社Meta Heroes"] },
   { label: "本店住所", value: ["〒530-0027", "大阪府大阪市北区堂山町1-5", "三共梅田ビル 8F"] },
-  { label: "設立日", value: ["2026年5月28日"] },
-  { label: "資本金", value: ["100万円"] },
-  { label: "店舗情報", value: ["なんば店", "〒556-0011", "大阪府大阪市浪速区難波中2-10-70", "なんばパークス1階"] },
+  { label: "設立日", value: ["2021年12月3日"] },
+  { label: "資本金", value: ["4100万円"] },
+  { label: "店舗情報", value: ["Hero Egg なんば店", "〒556-0011", "大阪府大阪市浪速区難波中2-10-70", "なんばパークス1階"] },
 ];
 
 export const STORE_SOCIALS = [
@@ -344,7 +344,7 @@ export const FOOTER_NAV = {
     { label: "プライバシーポリシー", href: "/privacy" },
     { label: "特定商取引法に基づく表記", href: "/tokushoho" },
   ],
-  copyright: "© Hero Egg, inc. All rights reserved.",
+  copyright: "© Meta Heroes, Inc. All rights reserved.",
 } as const;
 
 /* ========================================================================

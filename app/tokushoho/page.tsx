@@ -5,13 +5,13 @@ import { LegalPageLayout } from "@/components/sections/LegalPageLayout";
 export const metadata: Metadata = {
   title: "特定商取引法に基づく表記 | Hero Egg",
   description:
-    "株式会社Hero Eggが提供する有料サービスに関する、特定商取引法に基づく表記です。",
+    "株式会社Meta Heroesが提供する有料サービスに関する、特定商取引法に基づく表記です。",
 };
 
 /** 特商法の各行。value に JSX を許容（リンク・改行を含むため）。 */
 const ROWS: { label: string; value: React.ReactNode }[] = [
-  { label: "販売事業者", value: "株式会社Hero Egg" },
-  { label: "運営統括責任者", value: "近藤にこる" },
+  { label: "販売事業者", value: "株式会社Meta Heroes" },
+  { label: "運営統括責任者", value: "松石 和俊" },
   {
     label: "所在地",
     value: (

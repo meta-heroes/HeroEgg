@@ -87,7 +87,7 @@ function JobPostingJsonLd() {
     applicantLocationRequirements: { "@type": "Country", name: "JP" },
     hiringOrganization: {
       "@type": "Organization",
-      name: "株式会社Hero Egg",
+      name: "株式会社Meta Heroes",
     },
     jobLocation: {
       "@type": "Place",

@@ -11,14 +11,14 @@ import {
 export const metadata: Metadata = {
   title: "利用規約 | Hero Egg",
   description:
-    "株式会社Hero Eggが運営するDX教育施設「Hero Egg」および本ウェブサイト・関連サービスの利用規約です。",
+    "株式会社Meta Heroesが運営するDX教育施設「Hero Egg」および本ウェブサイト・関連サービスの利用規約です。",
 };
 
 export default function TermsPage() {
   return (
     <LegalPageLayout title="利用規約" eyebrow="Terms" updatedAt="2026年6月4日">
       <LegalP>
-        本利用規約（以下「本規約」といいます）は、株式会社Hero Egg（以下「当社」といいます）が運営するDX教育施設「Hero Egg」、本ウェブサイト、ならびにイベント・ワークショップ・コミュニティその他当社が提供する各種サービス（以下総称して「本サービス」といいます）の利用条件を定めるものです。利用者の皆さま（以下「利用者」といいます）には、本規約に従って本サービスをご利用いただきます。
+        本利用規約（以下「本規約」といいます）は、株式会社Meta Heroes（以下「当社」といいます）が運営するDX教育施設「Hero Egg」、本ウェブサイト、ならびにイベント・ワークショップ・コミュニティその他当社が提供する各種サービス（以下総称して「本サービス」といいます）の利用条件を定めるものです。利用者の皆さま（以下「利用者」といいます）には、本規約に従って本サービスをご利用いただきます。
       </LegalP>
 
       <LegalH2>第1条（適用）</LegalH2>
