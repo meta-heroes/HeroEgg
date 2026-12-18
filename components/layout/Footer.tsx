@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { FOOTER_NAV } from "@/lib/constants";
+import { FOOTER_NAV, isStaticPage } from "@/lib/constants";
 
 export function Footer() {
   return (
@@ -18,17 +18,20 @@ export function Footer() {
                   {col.title}
                 </Link>
                 <ul className="mt-3 md:mt-5 space-y-2.5">
-                  {col.links.map((link) => (
+                  {col.links.map((link) => {
+                    const ItemLink = isStaticPage(link.href) ? "a" : Link;
+                    return (
                     <li key={link.label}>
-                      <Link
+                      <ItemLink
                         href={link.href}
                         className="group inline-flex items-center gap-2 text-[13px] md:text-[15px] text-[#333]/75 hover:text-[#333] transition-colors"
                       >
                         <span className="h-[5px] w-[5px] rounded-full bg-[#333]/40 transition-colors group-hover:bg-[#333]" />
                         {link.label}
-                      </Link>
+                      </ItemLink>
                     </li>
-                  ))}
+                    );
+                  })}
                 </ul>
               </div>
             ))}

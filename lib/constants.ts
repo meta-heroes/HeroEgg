@@ -1,6 +1,14 @@
 /** Hero Egg 公式LINEの友だち追加URL（全LINEボタン共通の真実）。 */
 export const LINE_URL = "https://line.me/R/ti/p/@280dhzzg";
 
+/**
+ * GENKI LABOスクール HeroEgg校のページ。
+ * public/school/genki-labo/index.html（単体HTML）を next.config の rewrites で配信しているため、
+ * next/link のクライアント遷移ではなく通常の <a> で遷移させる（isStaticPage で判定）。
+ */
+export const GENKI_LABO_URL = "/school/genki-labo";
+export const isStaticPage = (href: string) => href.startsWith("/school/");
+
 export const NAV_ITEMS = [
   { label: "Hero Eggについて", href: "/about" },
   { label: "サービス", href: "/service-community" },
@@ -42,6 +50,7 @@ export const MAIN_NAV = [
     label: "プロダクト・サービス",
     href: "/service-community",
   },
+  { label: "科学実験教室（GENKI LABO）", href: GENKI_LABO_URL },
   {
     label: "イベント",
     href: "/events",
@@ -304,6 +313,7 @@ export const FOOTER_NAV = {
       links: [
         { label: "イベント案内", href: "/#event" },
         { label: "サービス一覧", href: "/#service" },
+        { label: "科学実験教室（GENKI LABO）", href: GENKI_LABO_URL },
       ],
     },
     {

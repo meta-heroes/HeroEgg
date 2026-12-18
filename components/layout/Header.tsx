@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { MAIN_NAV, LINE_URL } from "@/lib/constants";
+import { MAIN_NAV, LINE_URL, isStaticPage } from "@/lib/constants";
 
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -109,9 +109,11 @@ export function Header() {
         {/* メニュー内容 */}
         <nav className="px-8 py-8 overflow-y-auto h-full">
           <div className="space-y-1">
-            {MAIN_NAV.map((item) => (
+            {MAIN_NAV.map((item) => {
+              const ItemLink = isStaticPage(item.href) ? "a" : Link;
+              return (
               <div key={item.label}>
-                <Link
+                <ItemLink
                   href={item.href}
                   onClick={() => setIsMenuOpen(false)}
                   className="flex items-center justify-between py-4 text-[20px] font-bold text-[#333] hover:text-[#54c2dc] transition-colors border-b border-[#eee]"
@@ -120,7 +122,7 @@ export function Header() {
                   <svg width="8" height="14" viewBox="0 0 8 14" fill="none">
                     <path d="M1 1l6 6-6 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
-                </Link>
+                </ItemLink>
                 {"children" in item && item.children && (
                   <div className="pl-4 border-b border-[#eee]">
                     {item.children.map((child) => (
@@ -137,7 +139,8 @@ export function Header() {
                   </div>
                 )}
               </div>
-            ))}
+              );
+            })}
           </div>
 
           {/* CTAボタン */}
