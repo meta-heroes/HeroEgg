@@ -497,6 +497,44 @@ main .hero:before{display:none}
 }
 @media(max-width:367px){#access .he-ig-link{font-size:13px;padding:10px;gap:6px}#access .he-ig-logo{width:21px;height:21px}#access .where-address{font-size:.81rem}}
 </style><style>.briefing #apply{margin-top:0}</style>
+
+<style id="genki-five-step-flow">
+.lesson-flow{background:#f1fbfe;padding:clamp(38px,5vw,68px) 0 clamp(44px,5vw,76px);color:#123354}
+.lesson-flow .flow-inner{width:88%;max-width:1240px;margin:0 auto}
+.lesson-flow .flow-kicker{text-align:center;color:#007fa5;font-size:.86rem;font-weight:800;letter-spacing:.14em;margin:0 0 8px}
+.lesson-flow h2{text-align:center;font-size:clamp(1.65rem,2.55vw,2.35rem);line-height:1.45;margin:0 0 12px;font-weight:850;letter-spacing:.035em}
+.lesson-flow h2 span{background:linear-gradient(transparent 72%,#ffdc4c 72%,#ffdc4c 95%,transparent 95%);padding:0 .16em}
+.lesson-flow .flow-note{text-align:center;margin:0 auto 28px;max-width:760px;font-size:clamp(.93rem,1.1vw,1.04rem);line-height:1.8}
+.lesson-flow .flow-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(15px,1.8vw,25px)}
+.lesson-flow .flow-list li{position:relative;min-width:0;padding:0;border:2px solid #8acbdc;border-radius:14px;background:#fff;box-shadow:0 4px 0 #1233540c;text-align:center;overflow:visible}
+.lesson-flow .flow-list li.room{border-color:#efcf48}
+.lesson-flow .flow-label{display:flex;justify-content:center;align-items:center;gap:8px;margin:-2px -2px 0;padding:9px 5px;border-radius:12px 12px 0 0;background:#087da2;color:#fff;font-size:clamp(.78rem,1vw,.93rem);font-weight:800;line-height:1.35}
+.lesson-flow .room .flow-label{background:#ffdc45;color:#123354}
+.lesson-flow .flow-label b{font:800 .95rem Arial,sans-serif;border-right:1px solid currentColor;padding-right:8px}
+.lesson-flow .flow-card{padding:clamp(12px,1.25vw,18px) clamp(7px,.85vw,12px) clamp(14px,1.4vw,20px)}
+.lesson-flow .flow-card h3{font-size:clamp(.94rem,1.35vw,1.2rem);font-weight:850;line-height:1.45;margin:0 0 8px;letter-spacing:.015em}
+.lesson-flow .flow-card p{font-size:clamp(.79rem,1vw,.91rem);font-weight:500;line-height:1.7;margin:0;text-wrap:pretty}
+.lesson-flow .flow-list li:not(:last-child)::after{content:"";position:absolute;z-index:2;top:50%;left:calc(100% + 5px);width:clamp(9px,1vw,14px);height:clamp(13px,1.3vw,18px);background:#167895;clip-path:polygon(0 0,100% 50%,0 100%);transform:translateY(-50%)}
+.lesson-flow .flow-legend{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin-top:24px;font-size:.88rem;font-weight:700}
+.lesson-flow .flow-legend span{display:inline-flex;align-items:center;gap:7px}
+.lesson-flow .flow-legend i{display:inline-block;width:13px;height:13px;border-radius:4px;background:#087da2}
+.lesson-flow .flow-legend .room-legend i{background:#ffdc45;border:1px solid #efcf48}
+@media(max-width:1023px){
+ .lesson-flow{padding:40px 0 48px}.lesson-flow .flow-inner{width:90%;max-width:560px}
+ .lesson-flow .flow-note{margin-bottom:20px;text-align:left}
+ .lesson-flow .flow-list{grid-template-columns:1fr;gap:16px}
+ .lesson-flow .flow-list li{display:grid;grid-template-columns:68px 1fr;text-align:left}
+ .lesson-flow .flow-label{margin:-2px 0 -2px -2px;flex-direction:column;gap:4px;border-radius:12px 0 0 12px;padding:8px 3px;font-size:.82rem}
+ .lesson-flow .flow-label b{border:0;padding:0;font-size:1.15rem}
+ .lesson-flow .flow-card{padding:10px 14px}
+ .lesson-flow .flow-card h3{font-size:1rem;margin:0 0 3px}
+ .lesson-flow .flow-card p{font-size:.88rem;line-height:1.55}
+ .lesson-flow .flow-list li:not(:last-child)::after{top:calc(100% + 8px);left:50%;width:10px;height:13px;transform:translate(-50%,-50%) rotate(90deg)}
+ .lesson-flow .flow-legend{margin-top:18px;gap:10px 18px}
+}
+@media(max-width:767px){#school-heading .name-text small{font-size:.38em}}
+</style>
+
 </head>
 <body>
 
@@ -519,10 +557,10 @@ main .hero:before{display:none}
 <div class="spot">
 <div class="message">
 <div class="when"><span id="opening">2027年2月開校</span><b>小学1〜6年生対象</b></div>
-<h1 id="school-heading"><span class="name-text">元気先生<small>の<svg viewBox="0 0 54 34" fill="none" aria-hidden="true" stroke="currentColor" stroke-linecap="round" stroke-width="6.5"><path d="M7 20L5 5M23 22L31 6M37 30L51 21"/></svg></small></span><span class="course-title">科学実験教室</span></h1>
+<h1 id="school-heading"><span class="name-text">元気先生<small>監修！<svg viewBox="0 0 54 34" fill="none" aria-hidden="true" stroke="currentColor" stroke-linecap="round" stroke-width="6.5"><path d="M7 20L5 5M23 22L31 6M37 30L51 21"/></svg></small></span><span class="course-title">科学実験教室</span></h1>
 <p class="schoolname"><b>GENKI LABO</b> スクール HeroEgg校</p>
 <p class="place"><svg aria-hidden="true" class="icon"><use href="#pin"/></svg>大阪・なんばパークスで対面開催</p>
-<p class="teacher-text">テレビやYouTubeでおなじみの<span class="topic"><span class="full-name">市岡元気先生</span>の<br class="large-only">科学実験教室が、</span><span id="launch">大阪・なんばに開校！</span></p>
+<p class="teacher-text">市岡元気先生が監修する科学実験教室です。<br>授業では元気先生の動画を見ながら、現地講師の<strong>くもM先生</strong>と一緒に実験に取り組みます。</p>
 <div class="actions"><a class="btn sun" href="#briefing" id="dates"><svg class="icon"><use href="#cal"/></svg>無料説明会の日程を見る</a><a class="btn outline" href="#class-info"><svg class="icon"><use href="#clock"/></svg>時間・料金を見る</a></div>
 </div>
 <div class="stage">
@@ -568,6 +606,22 @@ main .hero:before{display:none}
 </div>
 <svg viewBox="0 0 1440 90" preserveAspectRatio="none" class="wave" aria-hidden="true"><path fill="white" d="M0 54Q220 0 520 51T1100 42Q1300 0 1440 25V90H0Z"/></svg>
 </section>
+<section class="lesson-flow" id="lesson-flow" aria-labelledby="lesson-flow-title">
+  <div class="flow-inner">
+    <p class="flow-kicker">HOW THE LESSON WORKS</p>
+    <h2 id="lesson-flow-title"><span>授業の流れ</span></h2>
+    <p class="flow-note">元気先生の動画と、教室での実験・対話を組み合わせて、子どもたちの「なぜ？」を深めていきます。</p>
+    <ol class="flow-list">
+      <li class="video"><div class="flow-label"><b>01</b>動画</div><div class="flow-card"><h3>元気先生の動画を見る</h3><p>今日の実験を映像でチェック。ふしぎや発見のヒントに出会います。</p></div></li>
+      <li class="room"><div class="flow-label"><b>02</b>教室</div><div class="flow-card"><h3>現地講師と問いを深める</h3><p>「どうなると思う？」くもM先生と一緒に予想し、考えを広げます。</p></div></li>
+      <li class="room"><div class="flow-label"><b>03</b>教室</div><div class="flow-card"><h3>一緒に実験する</h3><p>くもM先生と手順を確認しながら、自分の手で実験に挑戦します。</p></div></li>
+      <li class="video"><div class="flow-label"><b>04</b>動画</div><div class="flow-card"><h3>元気先生の動画に戻る</h3><p>動画の続きを見て、実験の結果や自分の予想と比べてみます。</p></div></li>
+      <li class="room"><div class="flow-label"><b>05</b>教室</div><div class="flow-card"><h3>現地講師と学びを深める</h3><p>「なぜそうなった？」をくもM先生と話し合い、発見を学びにつなげます。</p></div></li>
+    </ol>
+    <div class="flow-legend" aria-label="色の説明"><span><i></i>元気先生の動画</span><span class="room-legend"><i></i>現地講師と取り組む教室の時間</span></div>
+  </div>
+</section>
+
 <section class="journey content" id="lesson" aria-labelledby="lesson-heading">
 <div class="lesson-heading"><div class="kicker">Lesson</div><h2 id="lesson-heading"><span class="question">「どうなると思う？」</span><br>から始まる科学実験</h2></div>
 <div class="explore" role="group" aria-label="授業の流れを選ぶ">
@@ -676,7 +730,7 @@ function refresh() {
  get('apply').hidden=ended||!booking;
 
  if(ended) get('contact-copy').textContent='入会については、HeroEgg公式LINEからお気軽にお問い合わせください。';
- if(opened) {get('opening').textContent='大阪・なんば';get('launch').textContent='大阪・なんばに開校しました。';}
+ if(opened) {get('opening').textContent='大阪・なんば';}
 }
 refresh();setInterval(refresh,30000);
 const toggle=get('toggle');
